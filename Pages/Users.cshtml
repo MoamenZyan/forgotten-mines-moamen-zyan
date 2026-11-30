@@ -1,0 +1,61 @@
+﻿@page
+@{
+    ViewData["Title"] = "Users";
+}
+
+<h2>Users List</h2>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Role</th>
+        </tr>
+    </thead>
+    <tbody id="usersTable">
+        <tr>
+            <td colspan="4">Loading users...</td>
+        </tr>
+    </tbody>
+</table>
+
+<script>
+    async function loadUsers() {
+        const table = document.getElementById("usersTable");
+
+        try {
+            const response = await fetch("/api/users");
+
+            if (!response.ok) {
+                throw new Error("Failed to load users");
+            }
+
+            const users = await response.json();
+
+            table.innerHTML = "";
+
+            users.forEach(user => {
+                const row = document.createElement("tr");
+
+                [user.id, user.name, user.email, user.role]
+                    .forEach(value => {
+                        const cell = document.createElement("td");
+                        cell.textContent = value;
+                        row.appendChild(cell);
+                    });
+
+                table.appendChild(row);
+            });
+
+        } catch (error) {
+            table.innerHTML =
+                '<tr><td colspan="4">Error loading users</td></tr>';
+
+            console.error(error);
+        }
+    }
+
+    loadUsers();
+</script>

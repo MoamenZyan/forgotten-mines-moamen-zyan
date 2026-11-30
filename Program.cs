@@ -1,26 +1,45 @@
+using forgotten_mines.models;
+
 var builder = WebApplication.CreateBuilder(args);
 
-// Add services to the container.
 builder.Services.AddRazorPages();
 
 var app = builder.Build();
 
-// Configure the HTTP request pipeline.
-if (!app.Environment.IsDevelopment())
-{
-    app.UseExceptionHandler("/Error");
-    // The default HSTS value is 30 days. You may want to change this for production scenarios, see https://aka.ms/aspnetcore-hsts.
-    app.UseHsts();
-}
-
 app.UseHttpsRedirection();
+app.UseStaticFiles();
 
-app.UseRouting();
+app.MapRazorPages();
 
-app.UseAuthorization();
+// Mock API Endpoint
+app.MapGet("/api/users", () =>
+{
+    var users = new List<User>
+    {
+        new User
+        {
+            Id = 1,
+            Name = "Ahmed Mohamed",
+            Email = "ahmed@example.com",
+            Role = "Admin"
+        },
+        new User
+        {
+            Id = 2,
+            Name = "Sara Ali",
+            Email = "sara@example.com",
+            Role = "Developer"
+        },
+        new User
+        {
+            Id = 3,
+            Name = "Omar Hassan",
+            Email = "omar@example.com",
+            Role = "Tester"
+        }
+    };
 
-app.MapStaticAssets();
-app.MapRazorPages()
-   .WithStaticAssets();
+    return Results.Ok(users);
+});
 
 app.Run();
