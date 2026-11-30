@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\MMdShaaban\\Desktop\\forgotten-minds\\forgotten-minds\\forgotten-minds.csproj": {}
+    "C:\\Users\\MMdShaaban\\Desktop\\forgotten-minds\\forgotten-minds.csproj": {}
   },
   "projects": {
-    "C:\\Users\\MMdShaaban\\Desktop\\forgotten-minds\\forgotten-minds\\forgotten-minds.csproj": {
+    "C:\\Users\\MMdShaaban\\Desktop\\forgotten-minds\\forgotten-minds.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\MMdShaaban\\Desktop\\forgotten-minds\\forgotten-minds\\forgotten-minds.csproj",
+        "projectUniqueName": "C:\\Users\\MMdShaaban\\Desktop\\forgotten-minds\\forgotten-minds.csproj",
         "projectName": "forgotten-minds",
-        "projectPath": "C:\\Users\\MMdShaaban\\Desktop\\forgotten-minds\\forgotten-minds\\forgotten-minds.csproj",
+        "projectPath": "C:\\Users\\MMdShaaban\\Desktop\\forgotten-minds\\forgotten-minds.csproj",
         "packagesPath": "C:\\Users\\MMdShaaban\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\MMdShaaban\\Desktop\\forgotten-minds\\forgotten-minds\\obj\\",
+        "outputPath": "C:\\Users\\MMdShaaban\\Desktop\\forgotten-minds\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
