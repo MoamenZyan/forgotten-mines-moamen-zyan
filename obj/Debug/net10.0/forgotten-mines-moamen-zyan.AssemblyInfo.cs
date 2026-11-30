@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("forgotten-mines-moamen-zyan")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+86b0922c0869843bdb2896361e5d5e9174009563")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8d57dca24c00d79275abe988721e71bfa97f1886")]
 [assembly: System.Reflection.AssemblyProductAttribute("forgotten-mines-moamen-zyan")]
 [assembly: System.Reflection.AssemblyTitleAttribute("forgotten-mines-moamen-zyan")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

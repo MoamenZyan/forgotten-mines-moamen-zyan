@@ -1,1 +1,1 @@
-# forgotten-minds
+# forgotten-mines
